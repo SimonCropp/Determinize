@@ -11,8 +11,8 @@
          pinning is on, so what the tool ships is decided in this file rather than by resolution. -->
     <PackageVersion Include="Sbom" Version="1.0.0" />
     <PackageVersion Include="System.IO.Hashing" Version="11.0.0" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.192" />
-    <PackageVersion Include="ProjectFiles" Version="1.6.0" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.193" />
+    <PackageVersion Include="ProjectFiles" Version="1.7.0" />
     <PackageVersion Include="TUnit" Version="1.90.6" />
   </ItemGroup>
 </Project>
