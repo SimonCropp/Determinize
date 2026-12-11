@@ -4,7 +4,7 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="CliFx" Version="3.0.1" />
+    <PackageVersion Include="CliFx" Version="3.1.0" />
     <PackageVersion Include="DeterministicIoPackaging" Version="1.1.0" />
     <PackageVersion Include="DeterministicPdf" Version="2.4.0" />
     <!-- Transitive, via DeterministicIoPackaging's net10.0 group. Named here because transitive
